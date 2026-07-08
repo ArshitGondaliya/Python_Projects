@@ -1,5 +1,5 @@
 # Student Information   
-print("\bStudent Information System")                           
+print("Student Information System")                           
 name = input("Enter student name: ")
 age = int(input("Enter student age: "))
 std = input("Enter student Standered: ")
