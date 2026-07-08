@@ -17,7 +17,6 @@ def sub(no1, no2):
 def Mul(no1, no2):
     mul=no1*no2
     return mul
-
 def Div(no1, no2):
     div=no1/no2
     return div
